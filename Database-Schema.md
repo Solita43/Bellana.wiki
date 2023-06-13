@@ -1,1 +1,1 @@
-![](https://discordia-aa.s3.us-west-1.amazonaws.com/Screenshot+2023-06-12+170522.png)
+![](https://discordia-aa.s3.us-west-1.amazonaws.com/DB.png)
